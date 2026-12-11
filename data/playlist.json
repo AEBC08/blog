@@ -1,8 +1,15 @@
 {
   "id": 18597875286,
   "name": "MyBlogMusic",
-  "cover": "https://p2.music.126.net/ykuJm5ZvVvPMGKwbdV7gnQ==/109951171519692664.jpg",
+  "cover": "https://p1.music.126.net/oe9iwwxVYW8tAjU_9RhRvw==/109951174397158706.jpg",
   "tracks": [
+    {
+      "id": 3335043986,
+      "name": "欲泪海",
+      "artists": "MOCKER44. / 洛天依",
+      "cover": "https://p2.music.126.net/oe9iwwxVYW8tAjU_9RhRvw==/109951174397158706.jpg",
+      "duration": 124727
+    },
     {
       "id": 2729835929,
       "name": "Resonance",
@@ -67,5 +74,5 @@
       "duration": 233218
     }
   ],
-  "updatedAt": "2026-12-10T07:19:08.927Z"
+  "updatedAt": "2026-12-11T00:29:46.468Z"
 }
